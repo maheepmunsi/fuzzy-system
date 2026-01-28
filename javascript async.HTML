@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+
+<body>
+
+    <h1>javascript async / await</h1>
+    <h1 id="result"></h1>
+    <script>
+        async function add(a, b) {
+            return a + b;
+        }
+        async function main() {
+            let sum = await add(5, 10);
+            document.getElementById("result").innerHTML = sum;
+        }
+        main();
+    </script>
+</body>
+
+</html>
